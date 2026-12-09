@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<!-- saved from url=(0122)file:///C:/Users/JUANG/Documents/Codex/2026-10-22/necesito-hacer-la-guia-de-c5-2/outputs/repositorio_seminarios/index.html -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Evidencias del proyecto Tiempo y organización en la cafetería escolar, de Sofía Guampe y Nicolás Ospina, curso 10B-E.">
+  <title>Cafetería escolar | Repositorio del seminario</title>
+  <meta name="theme-color" content="#123d40">
+  <style>
+    :root { --ink:#143c3f; --teal:#123d40; --accent:#a6402c; --peach:#efb294; --cream:#f7f4ed; --white:#fff; --muted:#536362; --line:#d8ded7; --sage:#e6eee7; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:100px; }
+    body { margin:0; background:var(--cream); color:var(--ink); font:1rem/1.7 system-ui,-apple-system,"Segoe UI",sans-serif; -webkit-font-smoothing:antialiased; }
+    a { color:var(--accent); text-underline-offset:4px; }
+    a:hover { text-decoration-thickness:2px; }
+    a:focus-visible,summary:focus-visible { outline:3px solid #cf7950; outline-offset:5px; }
+    .wrap { width:min(1140px,calc(100% - 3rem)); margin-inline:auto; }
+    .skip { position:fixed; left:1rem; top:-5rem; background:white; padding:.7rem 1rem; z-index:50; }
+    .skip:focus { top:1rem; }
+    .topbar { position:sticky; top:0; z-index:20; background:rgba(247,244,237,.97); border-bottom:1px solid var(--line); }
+    .topbar-inner { display:flex; justify-content:space-between; align-items:center; gap:1.5rem; min-height:82px; }
+    .brand { display:flex; align-items:center; gap:.8rem; color:var(--ink); text-decoration:none; font-weight:750; line-height:1.25; }
+    .brand svg { width:42px; height:42px; flex-shrink:0; }
+    .brand small { display:block; font-size:.78rem; font-weight:500; letter-spacing:.08em; margin-top:.22rem; }
+    nav { display:flex; gap:1.5rem; align-items:center; }
+    nav a { font-size:.9rem; font-weight:650; text-decoration:none; color:var(--ink); padding:.4rem 0; }
+    nav a:hover { color:var(--accent); }
+    .hero { background:var(--teal); color:white; position:relative; overflow:hidden; }
+    .hero::after { content:""; position:absolute; width:460px; height:460px; border:1px solid #ffffff12; border-radius:50%; right:-260px; top:-200px; pointer-events:none; }
+    .hero-grid { display:grid; grid-template-columns:1.45fr 1fr; gap:5rem; align-items:center; padding-block:4.5rem 3.5rem; }
+    .eyebrow { font-size:.79rem; font-weight:700; text-transform:uppercase; letter-spacing:.13em; margin:0 0 1.4rem; color:var(--peach); }
+    h1 { font:normal clamp(2.9rem,5.6vw,4.65rem)/1.04 Georgia,"Times New Roman",serif; letter-spacing:-.045em; margin:0 0 1.6rem; max-width:13ch; }
+    h1 em { color:var(--peach); font-weight:normal; }
+    .intro { color:#dce8e4; max-width:52ch; font-size:1.05rem; margin:0 0 1.8rem; }
+    .hero-cta { display:inline-flex; background:var(--peach); color:#193a3b; text-decoration:none; padding:.82rem 1.25rem; border-radius:4px; font-weight:750; }
+    .hero-cta:hover { background:#f7c7ae; transform:translateY(-2px); }
+    .research { padding:1.8rem 0 1.8rem 2.4rem; border-left:1px solid #ffffff35; }
+    .research-label { text-transform:uppercase; font-size:.77rem; letter-spacing:.12em; color:#c7dad4; margin:0 0 1.4rem; }
+    .stat + .stat { margin-top:1.6rem; }
+    .stat-number { display:block; color:var(--peach); font:normal 4rem/.95 Georgia,serif; letter-spacing:-.04em; }
+    .stat-number span { color:#c3d5d0; font:normal 1.5rem Georgia,serif; }
+    .stat p { margin:.5rem 0 0; color:#eff5f1; max-width:25ch; }
+    .research small { display:block; color:#c3d5d0; font-size:.79rem; line-height:1.65; margin-top:1.5rem; }
+    .team { border-top:1px solid #ffffff25; display:flex; flex-wrap:wrap; gap:1.3rem 3rem; padding:1.4rem 0; font-size:.87rem; color:#e1eae5; }
+    .team strong { display:block; color:#b5cdc4; font-size:.71rem; text-transform:uppercase; letter-spacing:.09em; font-weight:600; margin-bottom:.15rem; }
+    main { padding-block:4rem 1rem; }
+    section { margin-bottom:4rem; }
+    .section-head { display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:end; margin-bottom:1.8rem; }
+    .section-kicker { font-size:.75rem; color:var(--accent); text-transform:uppercase; letter-spacing:.12em; font-weight:750; margin:0 0 .6rem; }
+    h2 { font:normal clamp(1.9rem,3vw,2.65rem)/1.14 Georgia,serif; letter-spacing:-.025em; margin:0; }
+    .section-head > p { color:var(--muted); margin:0; font-size:.95rem; }
+    .doc-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.1rem; }
+    .evidence { background:white; border:1px solid var(--line); padding:1.65rem; border-radius:8px; display:flex; flex-direction:column; transition:transform .2s,box-shadow .2s; }
+    .evidence:hover { transform:translateY(-3px); box-shadow:0 8px 22px #173b3b0c; }
+    .doc-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:1.3rem; gap:1rem; }
+    .filetype { display:inline-flex; align-items:center; gap:.5rem; color:#285446; font-size:.78rem; font-weight:800; letter-spacing:.06em; }
+    .filetype::before { content:""; width:13px; height:17px; border:1.5px solid currentColor; border-radius:2px; display:inline-block; background:linear-gradient(currentColor,currentColor) 3px 9px/5px 1px no-repeat; }
+    .filetype.excel { color:#22623d; }
+    .period { color:var(--muted); font-size:.8rem; margin:0; text-align:right; }
+    h3 { font-size:1.2rem; line-height:1.35; margin:0 0 .7rem; letter-spacing:-.02em; }
+    .evidence > p { color:var(--muted); margin:0 0 1.3rem; font-size:.94rem; }
+    .actions { margin-top:auto; border-top:1px solid #e9ede6; padding-top:1rem; }
+    .actions a { display:inline-block; font-size:.9rem; font-weight:750; }
+    .pending { display:flex; align-items:flex-start; gap:1rem; background:#f5e9d6; color:#694411; padding:1.2rem 1.4rem; border-radius:6px; margin-top:1.2rem; border-left:4px solid #b6792d; }
+    .pending-symbol { border:1.5px solid #94601a; width:25px; height:25px; border-radius:50%; flex:none; text-align:center; line-height:22px; margin-top:.2rem; font-weight:750; }
+    .pending h3 { font-size:1rem; color:#694411; margin-bottom:.25rem; }
+    .pending p { font-size:.9rem; margin:0; }
+    .note { color:var(--muted); font-size:.86rem; line-height:1.7; margin:1rem 0 0; }
+    details { margin-bottom:1.3rem; font-size:.88rem; color:var(--muted); }
+    summary { color:var(--ink); cursor:pointer; font-weight:650; padding:.25rem 0; }
+    details p { margin:.6rem 0 0; }
+    .excel-document { grid-column:1/-1; }
+    .presentation { grid-column:1/-1; display:grid; grid-template-columns:1fr auto; gap:1rem 2rem; background:var(--sage); border-color:#cbdacd; }
+    .presentation .doc-top { grid-column:1/-1; margin-bottom:.1rem; }
+    .presentation h3 { font-family:Georgia,serif; font-size:1.65rem; font-weight:normal; }
+    .presentation .actions { border:0; padding:0; margin:0; align-self:center; }
+    .presentation .actions a { background:var(--ink); color:white; padding:.85rem 1.15rem; border-radius:4px; text-decoration:none; }
+    .presentation .actions a:hover { background:#265859; }
+    .presentation p { margin:0; color:var(--muted); font-size:.94rem; }
+    .access { border-top:1px solid var(--line); padding-top:2.2rem; display:grid; grid-template-columns:1fr 1.3fr; gap:3rem; }
+    .access h2 { font-size:2rem; }
+    .access p { color:var(--muted); font-size:.94rem; margin-top:0; }
+    .access a { font-weight:700; }
+    footer { background:var(--teal); color:#d4e2dc; padding:1.7rem 0; font-size:.85rem; }
+    .footer-inner { display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+    footer a { color:var(--peach); }
+    code { overflow-wrap:anywhere; font-size:.9em; }
+    @media (max-width:850px) { .hero-grid { gap:2rem; } .research { padding-left:1.5rem; } .section-head { gap:1.5rem; } nav { gap:.8rem; } }
+    @media (max-width:650px) {
+      html { scroll-padding-top:140px; }
+      .wrap { width:calc(100% - 2rem); }
+      .topbar-inner { align-items:flex-start; flex-direction:column; gap:.7rem; padding:1rem 0 .8rem; }
+      .brand svg { width:34px; height:34px; }
+      .brand small { display:none; }
+      nav { width:100%; justify-content:space-between; gap:.5rem; }
+      nav a { font-size:.82rem; }
+      .hero-grid { grid-template-columns:1fr; padding:2.6rem 0 2rem; gap:2rem; }
+      h1 { font-size:3.3rem; max-width:14ch; }
+      .research { border-left:0; border-top:1px solid #ffffff35; padding:1.4rem 0 0; display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+      .research-label,.research small { grid-column:1/-1; margin:0; }
+      .stat + .stat { margin:0; }
+      .stat-number { font-size:3.1rem; }
+      .stat p { font-size:.9rem; }
+      .team { gap:1rem 1.5rem; }
+      main { padding-top:2.5rem; }
+      .section-head,.access { grid-template-columns:1fr; gap:1rem; }
+      .doc-grid { grid-template-columns:1fr; }
+      .evidence { padding:1.25rem; }
+      .presentation { grid-template-columns:1fr; }
+      .presentation .actions { margin-top:.5rem; }
+      section { margin-bottom:2.5rem; }
+    }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } * { transition:none!important; } .evidence:hover,.hero-cta:hover { transform:none; } }
+    @media print { .topbar,.skip,.hero-cta { display:none; } body { background:white; } .hero,footer { background:white; color:var(--ink); } .hero *,.team * { color:var(--ink)!important; } .hero-grid { padding:1rem 0; } .doc-grid { display:block; } .evidence { margin-bottom:1rem; break-inside:avoid; } .access { display:block; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="file:///C:/Users/JUANG/Documents/Codex/2026-10-22/necesito-hacer-la-guia-de-c5-2/outputs/repositorio_seminarios/index.html#contenido">Ir a las evidencias</a>
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="file:///C:/Users/JUANG/Documents/Codex/2026-10-22/necesito-hacer-la-guia-de-c5-2/outputs/repositorio_seminarios/index.html#inicio" class="brand" aria-label="Cafetería escolar, inicio">
+        <svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#123d40"></rect><path d="M12 19h17v7a7 7 0 0 1-7 7h-3a7 7 0 0 1-7-7v-7Z" stroke="#efb294" stroke-width="1.7"></path><path d="M29 20h2a4 4 0 0 1 0 8h-3M10 35h22M17 14v-4M23 14V8" stroke="#efb294" stroke-width="1.7" stroke-linecap="round"></path></svg>
+        <span>Cafetería escolar<small>REPOSITORIO DEL SEMINARIO</small></span>
+      </a>
+      <nav aria-label="Secciones del repositorio">
+        <a href="file:///C:/Users/JUANG/Documents/Codex/2026-10-22/necesito-hacer-la-guia-de-c5-2/outputs/repositorio_seminarios/index.html#periodo-1">Periodo 1</a>
+        <a href="file:///C:/Users/JUANG/Documents/Codex/2026-10-22/necesito-hacer-la-guia-de-c5-2/outputs/repositorio_seminarios/index.html#periodo-2">Periodo 2</a>
+        <a href="file:///C:/Users/JUANG/Documents/Codex/2026-10-22/necesito-hacer-la-guia-de-c5-2/outputs/repositorio_seminarios/index.html#acceso">Consultar archivos</a>
+      </nav>
+    </div>
+  </div>
+  <header class="hero" id="inicio">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Emprendimiento e innovación</p>
+          <h1>Tiempo y organización en la <em>cafetería escolar.</em></h1>
+          <p class="intro">Queremos comprender las filas y la espera para que comprar, comer y volver a clase no se convierta en una carrera contra el tiempo.</p>
+          <a class="hero-cta" href="file:///C:/Users/JUANG/Documents/Codex/2026-10-22/necesito-hacer-la-guia-de-c5-2/outputs/repositorio_seminarios/index.html#periodo-1">Explorar las evidencias</a>
+        </div>
+        <aside class="research" aria-label="Datos de la investigación">
+          <p class="research-label">Lo que nos contaron</p>
+          <div class="stat"><strong class="stat-number">8 <span>de 15</span></strong><p>estudiantes dijeron esperar más de 15 minutos.</p></div>
+          <div class="stat"><strong class="stat-number">10 <span>de 15</span></strong><p>señalaron la espera como el problema más frecuente.</p></div>
+          <small>Encuesta del proyecto, preguntas 2 y 4. Se aplicó en la tienda, pero preguntaba por las filas del colegio en general. Son tiempos declarados, no mediciones.</small>
+        </aside>
+      </div>
+      <div class="team">
+        <span><strong>Grupo e integrantes</strong>Sofía Guampe G y Nicolás Ospina R.</span>
+        <span><strong>Curso</strong>10B-E</span>
+        <span><strong>Última actualización</strong><time datetime="2026-12-08">8 de diciembre de 2026</time></span>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="contenido">
+    <section id="periodo-1" aria-labelledby="titulo-p1">
+      <div class="section-head"><div><p class="section-kicker">La investigación</p><h2 id="titulo-p1">Trabajo acumulado del periodo 1</h2></div><p>El problema, la encuesta y las ideas que exploramos. Los resultados y registros R1–R3 están dentro de C5–C10; los escaneos C1–C4 siguen pendientes.</p></div>
+      <div class="doc-grid">
+      <article class="evidence">
+        <div class="doc-top"><span class="filetype">PDF</span><p class="period">Periodo 1 · C5–C10</p></div>
+        <h3>Guía de criterios C5–C10</h3>
+        <p>Trabajo sobre los usuarios de la cafetería, resultados de la encuesta, hallazgos, comparación de oportunidades, desafío e ideas exploratorias del proyecto.</p>
+        <p class="actions"><a href="file:///C:/Users/JUANG/Documents/Codex/2026-10-22/necesito-hacer-la-guia-de-c5-2/outputs/repositorio_seminarios/periodo-1/guia-c5-10/C5-10.pdf">Abrir trabajo acumulado C5–C10 en PDF</a></p>
+      </article>
+      <article class="evidence">
+        <div class="doc-top"><span class="filetype">LATEX</span><p class="period">Periodo 1 · Fuente editable</p></div>
+        <h3>Código LaTeX del trabajo C5–C10</h3>
+        <p>Archivo fuente para editar y compilar la guía. El equipo indica que este documento no utiliza imágenes externas.</p>
+        <p class="actions"><a href="file:///C:/Users/JUANG/Documents/Codex/2026-10-22/necesito-hacer-la-guia-de-c5-2/outputs/repositorio_seminarios/periodo-1/fuentes-latex/main.tex" download="main.tex">Descargar código LaTeX del trabajo</a></p>
+      </article>
+      </div>
+      <div class="pending" role="note"><span class="pending-symbol" aria-hidden="true">!</span><div>
+        <h3>Guías C1–C4: pendientes de escanear</h3>
+        <p>Ya están diligenciadas, según el equipo. Falta cargar los escaneos completos, incluidas las caras con respuestas. Esta parte de la entrega permanece pendiente.</p>
+      </div></div>
+      <p class="note">Los archivos originales de la encuesta u otros anexos existentes que se conserven por separado también deben incorporarse al repositorio y enlazarse desde esta sección. No se sustituyen por un resumen nuevo.</p>
+    </section>
+    <section id="periodo-2" aria-labelledby="titulo-p2">
+      <div class="section-head"><div><p class="section-kicker">El trabajo compartido</p><h2 id="titulo-p2">Periodo 2: evidencias de C1 y C2</h2></div><p>Las coevaluaciones de las dos sesiones, el registro en Excel y la presentación que utilizamos para compartir el proyecto.</p></div>
+      <div class="doc-grid">
+      <article class="evidence">
+        <div class="doc-top"><span class="filetype">PDF</span><p class="period">Periodo 2 · Sesión 1</p></div>
+        <h3>Primera guía de coevaluación</h3>
+        <p>Valoraciones y retroalimentación sobre los proyectos observados en la sesión realizada en grupos mixtos.</p>
+        <p class="actions"><a href="file:///C:/Users/JUANG/Documents/Codex/2026-10-22/necesito-hacer-la-guia-de-c5-2/outputs/repositorio_seminarios/periodo-2/escaneos/Primera%20Coevaluaci%C3%B3n.pdf">Abrir guía 1 diligenciada en PDF</a></p>
+      </article>
+      <article class="evidence">
+        <div class="doc-top"><span class="filetype">PDF</span><p class="period">Periodo 2 · Sesión 2</p></div>
+        <h3>Segunda guía de coevaluación</h3>
+        <p>Archivo diligenciado con las cuatro valoraciones por grupo, la fortaleza y la mejora concreta registradas durante la segunda sesión.</p>
+        <p class="actions"><a href="file:///C:/Users/JUANG/Documents/Codex/2026-10-22/necesito-hacer-la-guia-de-c5-2/outputs/repositorio_seminarios/periodo-2/escaneos/Segunda%20Coevaluaci%C3%B3n.pdf">Abrir guía 2 diligenciada en PDF</a></p>
+      </article>
+      <article class="evidence excel-document">
+        <div class="doc-top"><span class="filetype excel">EXCEL</span><p class="period">Periodo 2 · Sesión 2</p></div>
+        <h3>Segunda coevaluación en la plantilla del docente</h3>
+        <p>Registro de la segunda guía en formato <code>.xlsx</code>, para consultar junto con el PDF de esa sesión. La plantilla contiene las hojas Instrucciones, Grupos y Coevaluaciones.</p>
+        <details><summary>Datos que no aparecen en el original</summary><p>Registros Grupo 1 a Grupo 12, campo «Nombre del proyecto»: <strong>sin dato en el original</strong>. La guía identifica a los grupos por sus integrantes. El grupo evaluador aparece como Sofía Guampe y Nicolás Ospina, sin número de grupo.</p></details>
+        <p class="actions"><a href="file:///C:/Users/JUANG/Documents/Codex/2026-10-22/necesito-hacer-la-guia-de-c5-2/outputs/repositorio_seminarios/periodo-2/excel/Segunda%20Coevaluaci%C3%B3n%20Excel.xlsx" download="">Descargar guía 2 en Excel</a></p>
+      </article>
+      <article class="evidence presentation">
+        <div class="doc-top"><span class="filetype">PRESENTACIÓN PDF</span><p class="period">Periodo 2 · Exposición</p></div>
+        <div><h3>Tiempo y organización en la cafetería escolar</h3>
+        <p>La presentación que el equipo identifica como la utilizada en su exposición: el problema y dos alternativas de solución.</p></div>
+        <p class="actions"><a href="file:///C:/Users/JUANG/Documents/Codex/2026-10-22/necesito-hacer-la-guia-de-c5-2/outputs/repositorio_seminarios/periodo-2/presentacion/presentacion_seminarios%20%281%29.pdf">Ver presentación del proyecto</a></p>
+      </article>
+      </div>
+      <p class="note"><strong>Sobre las guías:</strong> los PDF deben contener todas las hojas y caras diligenciadas de cada sesión. Si los originales se realizaron en papel, se requieren sus escaneos completos; una transcripción digital no los sustituye.</p>
+    </section>
+    <section id="acceso" class="access" aria-labelledby="titulo-acceso">
+      <div><p class="section-kicker">Todo en un mismo lugar</p><h2 id="titulo-acceso">Cómo consultar los archivos</h2></div>
+      <div><p>Para abrir la página sin publicarla, descarga el repositorio con <strong>Code → Download ZIP</strong>, extrae la carpeta completa y abre <strong>index.html</strong> en tu navegador. Mantén las carpetas de evidencias en su ubicación.</p>
+      <p><a href="https://github.com/sofi141281/Seminarios">Consultar el repositorio del equipo en GitHub</a></p>
+      <p class="note">Guardar el HTML no publica un sitio web. La entrega debe incluir el acceso a esta página y comprobar que abre los documentos.</p></div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>Sofía Guampe G y Nicolás Ospina R. · 10B-E</span><a href="file:///C:/Users/JUANG/Documents/Codex/2026-10-22/necesito-hacer-la-guia-de-c5-2/outputs/repositorio_seminarios/index.html#inicio">Volver al inicio</a></div></footer>
+
+
+</body></html>
